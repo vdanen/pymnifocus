@@ -1,7 +1,7 @@
 # pymnifocus
 
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/vdanen/pymnifocus?sort=semver)
-![PyPI release](https://img.shields.io/pypi/p/pymnifocus)
+![PyPI release](https://img.shields.io/pypi/v/pymnifocus)
 ![Downloads](https://static.pepy.tech/badge/pymnifocus)
 
 A Python toolkit for [OmniFocus](https://www.omnigroup.com/omnifocus) on macOS: an MCP server for AI assistant integration (Cursor, Claude, Gemini) and a standalone CLI query tool.
