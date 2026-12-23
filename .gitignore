@@ -34,4 +34,4 @@ Thumbs.db
 htmlcov/
 
 # Brew
-Formula
+/Formula/pymnifocus.rb
